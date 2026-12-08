@@ -16,4 +16,5 @@ background-blur = 60
 
 auto-update = off
 
-shell-integration-features = true
+shell-integration = zsh
+shell-integration-features = ssh-terminfo,sudo
