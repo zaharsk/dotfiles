@@ -55,6 +55,8 @@ brew "shfmt"
 brew "starship"
 # Command-line interface for SQLite
 brew "sqlite"
+# Easiest, most secure way to use WireGuard and 2FA
+brew "tailscale"
 # Incremental parsing library
 brew "tree-sitter"
 # UNIX shell (command interpreter)
